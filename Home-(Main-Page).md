@@ -4,7 +4,7 @@ Welcome to the **RentItOut** API documentation! This platform facilitates item r
 
 - **Project Repository**: [GitHub - malhaq/RentItOut](https://github.com/malhaq/RentItOut)
 - **Technologies**: Node.js, Express, MongoDB (Mongoose)
-
+- ** Postman : [Link](https://jaber-shareef-and-mohammad.postman.co/workspace/Jaber%2C-Shareef%2C-and-Mohammad-Wo~b600fcd2-0f27-49a4-b2ba-dde52f4a2f7e/folder/34422766-fae69549-c1d8-4e90-a8e3-23fa54f686ce)
 # Setup and Installation
 
 ## Requirements
