@@ -126,6 +126,7 @@ With the server running, use these endpoints to interact with the RentItOut plat
    ```bash
    curl -X  localhost:3000/feedback/ask/owners
 
+
 ### Features and Roadmap
 
 **Current Features**
