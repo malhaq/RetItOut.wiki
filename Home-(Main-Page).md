@@ -124,7 +124,10 @@ With the server running, use these endpoints to interact with the RentItOut plat
 10. ### Request owner Feedback (PSOT)
    ```bash
    curl -X  localhost:3000/feedback/ask/owners 
+
 This code provides example requests with brief explanations, helping users understand how to interact with each endpoint
+
+
 
 ### Features and Roadmap
 
