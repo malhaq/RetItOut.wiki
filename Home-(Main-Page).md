@@ -162,7 +162,7 @@ With the server running, use these endpoints to interact with the RentItOut plat
 * showing the items with high rentals as recommendations
 * create, and retrieve the platform revenues
 
-###External API 
+**External API** 
 * FOURSQUARE maps API 
 utilized to help with the logistics and delivery 
 
