@@ -121,7 +121,7 @@ With the server running, use these endpoints to interact with the RentItOut plat
    ```bash
    curl -X DELETE localhost:3000/AQ/deleteComment{commentID}
 
-10.### Request owner Feedback (POST)
+10. ### Request owner Feedback (POST)
    ```bash
    curl -X  localhost:3000/feedback/ask/owners 
 
