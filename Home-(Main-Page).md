@@ -67,6 +67,22 @@ With the server running, use these endpoints to interact with the RentItOut plat
 | POST   | `/api/rentremail `| notify the renter by email       |
 | POST   | `/api/forgetpass `| user can create new password     |
 | POST   | `/api/otp `       | sending otp code to verify email |
+| PUT	|/api/verify-otp	|Verify the email using OTP|
+| POST	|/api/resend-otp	|Resend verification OTP|
+| PUT	|/api/delivery/:id	|Rate the delivery driver by his ID|
+| PUT	|/api/order/:id	|Rate the ordered item by its ID|
+| GET	|/api/delivery/unassigned	|Get all the orders that need delivery but not assigned to any|
+| PUT	|/api/delivery/:id/assigned/	|Delivery driver assigns an order to himself|
+| PUT	|/api/delivery/:id/delivered/	|Mark an order as delivered|
+| GET	|/api/delivery/tobe-delivered/	|Get all driver's undelivered orders|
+| GET	|/api/delivery/my-orders/	|Get all delivery orders, both delivered and undelivered|
+| GET	|/api/my-orders/	|Get all orders placed by a specific renter|
+| POST	|/api/:id/pickup/	|Add or update the pickup location for an item|
+| PUT	|/api/:id/order-pickup/	|Update the pickup location for an order|
+| DELETE |/api/delete/admin/:id	|Delete admin account by ID (only by admins)|
+| DELETE |/api/delete/renter/:id	|Delete renter account by ID (admin or user himself)|
+| DELETE |/api/owner/renter/:id	|Delete owner account by ID (admin or user himself)|
+| DELETE |/api/delivery/renter/:id	|Delete delivery account by ID (admin or user himself)|
 
 ## Example Requests
 
