@@ -4,7 +4,7 @@ Welcome to the **RentItOut** API documentation! This platform facilitates item r
 
 - **Project Repository**: [GitHub - malhaq/RentItOut](https://github.com/malhaq/RentItOut)
 - **Technologies**: Node.js, Express, MongoDB (Mongoose)
-- **Postman: [Link](https://jaber-shareef-and-mohammad.postman.co/workspace/Jaber%2C-Shareef%2C-and-Mohammad-Wo~b600fcd2-0f27-49a4-b2ba-dde52f4a2f7e/request/34422766-40930d38-50f0-4d2e-870f-339981da3a9f?tab=body)
+- **Postman**: [Link](https://jaber-shareef-and-mohammad.postman.co/workspace/Jaber%2C-Shareef%2C-and-Mohammad-Wo~b600fcd2-0f27-49a4-b2ba-dde52f4a2f7e/request/34422766-40930d38-50f0-4d2e-870f-339981da3a9f?tab=body)
 
 # Setup and Installation
 
@@ -123,7 +123,7 @@ With the server running, use these endpoints to interact with the RentItOut plat
    ```bash
    curl -X DELETE localhost:3000/AQ/deleteComment{commentID}
 
-10. ### Request owner Feedback (POST)
+1. ### Request owner Feedback (POST)
    ```bash
    curl -X  localhost:3000/feedback/ask/owners 
 
