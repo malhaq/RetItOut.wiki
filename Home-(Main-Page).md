@@ -4,7 +4,7 @@ Welcome to the **RentItOut** API documentation! This platform facilitates item r
 
 - **Project Repository**: [GitHub - malhaq/RentItOut](https://github.com/malhaq/RentItOut)
 - **Technologies**: Node.js, Express, MongoDB (Mongoose)
-- ** Postman : [Link](https://jaber-shareef-and-mohammad.postman.co/workspace/Jaber%2C-Shareef%2C-and-Mohammad-Wo~b600fcd2-0f27-49a4-b2ba-dde52f4a2f7e/folder/34422766-fae69549-c1d8-4e90-a8e3-23fa54f686ce)
+
 # Setup and Installation
 
 ## Requirements
@@ -40,6 +40,32 @@ With the server running, use these endpoints to interact with the RentItOut plat
 | POST   | `/api/items`      | Add a new item                   |
 | PUT    | `/api/items/:id`  | Update item details              |
 | DELETE | `/api/items/:id`  | Remove an item from the database |
+| POST   | `/api/ownersignup`| create new owner in the database |
+| POST   | `/api/rentrsignup`| create new rentr in the database |
+| POST   | `/api/delivsignup`| create new deliv in the database |
+| POST   | `/api/adminsignup`| create an admin in the database  |
+| POST   | `/api/ownersignup`| login  the owner in the platform |
+| POST   | `/api/rentrsignup`| login  the renter in the platform|
+| POST   | `/api/delivsignup`| login  the delivy in the platform|
+| POST   | `/api/adminsignup`| login an admin in the platform   |
+| POST   | `/api/onrinsu:id` | owner subscription the insurance |
+| POST   | `/api/ouninsu:id` | owner unsubscribes the insurance |
+| POST   | `/api/complain:id`| renter complaint about some item |
+| POST   | `/api/admfeedback`| owner ask owners,renter feedback |
+| POST   | `/api/comment:id` | renters add comment about product|
+| POST   | `/api/question:id`| renters ask owner for item       |
+| GET    | `/api/Owners`     | admin retrieves all owners       |
+| GET    | `/api/renters`    | admin retrieves all renters      |
+| GET    | `/api/delivery`   | admin retrieves all delivery's   |
+| PUT    | `/api/insu:id`    | admin update insurance details   |
+| DELETE | `/api/insu:id`    | admin delete insurance           |
+| GET    | `/api/recomd `    | recommendation for high rent item|
+| POST   | `/api/recomd:n `  | recommendation  n high rent item |
+| GET    | `/api/revenues `  | retrieving all platform revenues |
+| POST   | `/api/owneremail `| notify the owner by email        |
+| POST   | `/api/rentremail `| notify the renter by email       |
+| POST   | `/api/forgetpass `| user can create new password     |
+| POST   | `/api/otp `       | sending otp code to verify email |
 
 ## Example Requests
 
@@ -70,8 +96,35 @@ With the server running, use these endpoints to interact with the RentItOut plat
    ```bash
    This code provides example requests with brief explanations, helping users understand how to interact with each endpoint
 
+6. ### Create New owner (POST)
+   ```bash
+   curl -X POST -H "Content-Type: application/json" -d '{
+    "userName":"jaber Mohammad",
+    "age":"21",
+    "email": "jab@gmail.com",
+    "address":"Nablus - Plastain",
+    "phoneNumber":"0595050784",
+    "gender":"Male",
+    "password": "85269741"
+   }' localhost:3000/auth/ownerSignUp
 
-***
+7. ### List All Insurances (GET)
+   ```bash
+   curl localhost:3000/admin/allInsurance
+
+8. ### Update Insurance (PUT)
+   ```bash
+   curl -X PUT -H "Content-Type: application/json" -d '{
+     "price": 100
+   }' localhost:3000/admin/updateInsurance/{insuranceId}
+
+9. ### Delete Comment (DELETE)
+   ```bash
+   curl -X DELETE localhost:3000/AQ/deleteComment{commentID}
+
+10. ### Request owner Feedback (PSOT)
+   ```bash
+   curl -X  localhost:3000/feedback/ask/owners
 
 ### Features and Roadmap
 
@@ -79,6 +132,14 @@ With the server running, use these endpoints to interact with the RentItOut plat
 * Create, view, update, and delete rental listings
 * Flexible rental durations and pricing models
 * RESTful API for managing rentable items
+* create, view, update, and delete users 
+* logging users into renter platform
+* managing forget password procccess
+* create, update, view, and delete insurances
+* create and delete a comment posted to owner about a certain item
+* requesting the renter and owners to write feedbacks
+* showing the items with high rentals as recommendations
+* create, and retrieve the platform revenues
 
 **Planned Enhancements**
 * User authentication and authorization
