@@ -94,7 +94,7 @@ With the server running, use these endpoints to interact with the RentItOut plat
 
 5. Replace {itemId} with the actual ID of the item you want to delete.
    ```bash
-  This code provides example requests with brief explanations, helping users understand how to interact with each endpoint
+   This code provides example requests with brief explanations, helping users understand how to interact with each endpoint
 
 6. ### Create New owner (POST)
    ```bash
