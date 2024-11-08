@@ -11,6 +11,7 @@ Welcome to the **RentItOut** API documentation! This platform facilitates item r
 ## Requirements
 
 - Node.js
+- Express.js
 - MongoDB
 - Git
 
@@ -149,6 +150,9 @@ With the server running, use these endpoints to interact with the RentItOut plat
 * Create, view, update, and delete rental listings
 * Flexible rental durations and pricing models
 * RESTful API for managing rentable items
+* Email verification with OTP, verify,resend and generate
+* JWT verification with each API call
+* Logistics Management, suggesting pickup location based on the current location , map integration
 * create, view, update, and delete users 
 * logging users into renter platform
 * managing forget password procccess
@@ -157,6 +161,11 @@ With the server running, use these endpoints to interact with the RentItOut plat
 * requesting the renter and owners to write feedbacks
 * showing the items with high rentals as recommendations
 * create, and retrieve the platform revenues
+
+##External API 
+* FOURSQUARE maps API 
+utilized to help with the logistics and delivery 
+
 
 **Planned Enhancements**
 * User authentication and authorization
